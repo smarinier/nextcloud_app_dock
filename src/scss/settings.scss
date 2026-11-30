@@ -1,0 +1,134 @@
+/**
+ * SPDX-FileCopyrightText: 2026 Sebastien Marinier <seb@smarinier.net>
+ * SPDX-License-Identifier: AGPL-3.0-or-later
+ */
+
+.app-dock-settings {
+	&-row {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: flex-start;
+		gap: 8px 20px;
+		margin-bottom: 16px;
+
+		&--disabled {
+			opacity: 0.5;
+		}
+
+		&-label {
+			display: flex;
+			flex-direction: column;
+			width: 300px;
+			max-width: 100%;
+			padding-top: 8px;
+
+			em {
+				color: var(--color-text-maxcontrast);
+			}
+		}
+
+		&-value {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			gap: 8px 12px;
+			flex: 1 1 300px;
+		}
+	}
+
+	&-preview {
+		display: block;
+		max-width: 100%;
+		margin: 0 0 16px;
+	}
+
+	// The scope outweighs the global button rules of the server, which remove the border.
+	& &-color button.app-dock-settings-color-value {
+		width: 60px;
+		height: 30px;
+		min-height: 0;
+		margin: 0;
+		padding: 0;
+		border-radius: var(--border-radius, 6px);
+		border: 1px solid var(--color-border-dark);
+		cursor: pointer;
+	}
+
+	&-section-footer {
+		display: flex;
+		justify-content: flex-end;
+		margin-top: 12px;
+	}
+
+	&-range {
+		display: inline-flex;
+		align-items: center;
+		gap: 10px;
+
+		em {
+			color: var(--color-text-maxcontrast);
+		}
+
+		input {
+			min-height: auto;
+		}
+	}
+
+	&-app-icon {
+		width: 16px;
+		height: 16px;
+		margin-inline-end: 6px;
+		vertical-align: middle;
+		filter: var(--background-invert-if-bright);
+	}
+
+	&-modal {
+		padding: 20px;
+
+		h2 {
+			margin-top: 0;
+			font-size: 1.2em;
+		}
+
+		&-footer {
+			display: flex;
+			justify-content: flex-end;
+			gap: 8px;
+			margin-top: 20px;
+		}
+	}
+
+	&-modal-help {
+		margin-bottom: 12px;
+		color: var(--color-text-maxcontrast);
+	}
+
+	&-draggable {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 8px;
+		padding: 2px 12px;
+		border-bottom: 1px solid var(--color-border);
+
+		&-handle {
+			padding: 8px;
+			color: var(--color-text-maxcontrast);
+			font-size: 1.2em;
+			cursor: grab;
+		}
+	}
+
+	&-save {
+		padding: 0 30px 30px;
+
+		&-help {
+			margin-bottom: 12px;
+			color: var(--color-text-maxcontrast);
+		}
+
+		.notecard {
+			margin-bottom: 12px;
+		}
+	}
+}
