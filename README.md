@@ -2,6 +2,8 @@
 
 App Dock displays the Nextcloud apps in a dock, on a chosen side of the window. 
 
+![](screenshots/app_dock.png)
+
 ## Features
 
 - The dock is hidden and shown over the content when the pointer reaches the edge of the window. At the bottom, it can also be shown permanently, in the space left below the content, which is resized accordingly.
